@@ -1,0 +1,20 @@
+{
+  "name": "breame",
+  "package": "breame",
+  "version": "1.0.0",
+  "title": "مكتبة breame للغة APL",
+  "description": "مكتبة breame للغة APL. كلمات عربية للغة APL تلف حزمة breame.",
+  "entry": "breame_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "breame"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "breame"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-breame"
+}
